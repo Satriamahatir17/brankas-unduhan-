@@ -1,6 +1,6 @@
 services:
   - type: web
-    name: brankas-unduhan
+    name: brankas-unduhan-satria17
     runtime: docker
     plan: free
     envVars:
